@@ -1,0 +1,231 @@
+<!-- dining.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dining Room Designs - Yadav's Interior Design</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .h1 {
+            text-align: center;
+            font-weight: bold;
+            font-size: 40px;
+        }
+
+        /* Header */
+        header {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 20px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            color: #ecf0f1;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            padding: 6px 12px;
+            border-radius: 4px;
+        }
+
+        nav ul li a:hover,
+        nav ul li a.active {
+            background-color: #e67e22;
+            color: #fff;
+        }
+
+        /* Page header */
+        .page-header {
+            background-color: #ecf0f1;
+            padding: 40px 0;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .page-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        .page-header p {
+            font-size: 1.2rem;
+            color: #7f8c8d;
+        }
+
+        /* Gallery grid */
+        .design-gallery .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .design-item {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .design-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .design-item h3 {
+            font-size: 1.3rem;
+            color: #e67e22;
+            margin: 15px 20px 8px;
+        }
+
+        .design-item p {
+            font-size: 1rem;
+            color: #555;
+            margin: 0 20px 20px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 15px 0;
+            text-align: center;
+            margin-top: 60px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            nav ul {
+                flex-direction: column;
+                gap: 15px;
+                align-items: center;
+            }
+
+            .page-header h2 {
+                font-size: 1.8rem;
+            }
+
+            .page-header p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="h1">Yadav's Interior Design</h1>
+            <nav>
+                <ul>
+                    <li><a href="/main">Home</a></li>
+                    <li><a href="/hall">Hall Designs</a></li>
+                    <li><a href="/bedroom">Bedroom Designs</a></li>
+                    <li><a href="/dining" class="active">Dining Room Designs</a></li>
+                    <li><a href="/kitchen">Kitchen Designs</a></li>
+                     <li><a href="/bathroom" >Bathroom Designs</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h2>Dining Room Design Collection</h2>
+                <p>Elegant dining spaces perfect for gatherings and meals</p>
+            </div>
+        </section>
+
+        <section class="design-gallery">
+            <div class="container">
+                <div class="gallery-grid">
+
+                    
+                   <div class="design-item">
+                       <img src="https://media.designcafe.com/wp-content/uploads/2020/04/11170923/dining-room-wall-decor-for-your-home.jpg" alt="Modern dining room with large wooden table and chandelier" />
+                       <h3>Wall Art Inspired Dining</h3>
+                       <p>Modern space enriched with artistic wall decor and sleek furniture in neutral tones.</p>
+                    </div>
+
+                    <div class="design-item">
+                        <img src="https://cdn.home-designing.com/wp-content/uploads/2023/05/tropical-dining-room.jpg" alt="Tropical dining room with plants and natural light" />
+                        <h3>Tropical Natural Dining</h3>
+                        <p>Bright, breezy setting with lush greenery, wooden textures, and an island-inspired feel.</p>
+                     </div>
+
+                    <div class="design-item">
+                        <img src="https://www.monnaieinteriors.com/assets/main/images/resource/design-slider/dining/dining-room-interior-ideas-lights-and-wall-d%C3%A9cor.jpg" alt="Formal dining room with chandelier and elegant decor" />
+                        <h3>Luxury Lighting Ambience</h3>
+                        <p>Opulent dining setup with decorative lighting, accent wall, and refined interior finishes.</p>
+                     </div>
+
+                     <div class="design-item">
+                        <img src="https://img.interiorcompany.com/interior/webproduct/contemporary-dining-room-design-with-marble-table-and-accent-wall-img.png?aio=w-1200;" alt="Modern dining nook with marble table" />
+                        <h3>Marble Accent Dining</h3>
+                        <p>Compact yet high-end design featuring a round marble table and a bold accent wall.</p>
+                     </div>
+
+                   <div class="design-item">
+                       <img src="https://st.hzcdn.com/simgs/pictures/dining-rooms/jane-lockhart-kylemore-custom-home-jane-lockhart-design-img~4571b65c01145d66_14-2307-1-586a68d.jpg" alt="Elegant traditional dining room" />
+                         <h3>Classic Traditional Setting</h3>
+                         <p>Warm, sophisticated dining space with plush seating, rich wood tones, and elegant décor.</p>
+                   </div>
+
+                    <div class="design-item">
+                         <img src="https://media.designcafe.com/wp-content/uploads/2020/04/11171335/marble-dining-room-wall-decor.jpg" alt="Minimalist dining room with marble wall" />
+                         <h3>Modern Marble Elegance</h3>
+                         <p>Minimalist design elevated by a luxurious marble backdrop and streamlined furnishings.</p>
+                    </div>
+             
+
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Yadav's Interior Design. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

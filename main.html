@@ -1,0 +1,310 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yadav's Interior Design - Home</title>
+    <style>body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+/* Container for fixed width and centered content */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.h1{
+    text-align: center;
+    font-weight: bold;
+    font-size: 40px;
+   
+}
+
+/* Header */
+header {
+    background-color: #2c3e50;
+    padding: 20px 0;
+    color: #fff;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin-top: 10px;
+}
+
+nav ul li a {
+    color: #bdc3c7;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #ecf0f1;
+}
+
+/* Hero Section */
+.hero {
+    background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+    box-shadow: inset 0 0 0 1000px rgba(44, 62, 80, 0.6);
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    font-weight: 300;
+}
+
+/* Featured Rooms Section */
+.featured-rooms {
+    padding: 60px 0;
+    background-color: #fff;
+}
+
+.featured-rooms h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #2c3e50;
+}
+
+/* Grid for room cards */
+.room-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Room Card */
+.room-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.room-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.room-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.room-card h3 {
+    margin: 20px;
+    font-size: 1.5rem;
+    color: #34495e;
+    flex-grow: 1;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #2980b9;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    margin: 0 20px 20px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #1f618d;
+}
+
+/* About Preview Section */
+.about-preview {
+    padding: 60px 0;
+    background-color: #ecf0f1;
+}
+
+.about-preview h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #2c3e50;
+}
+
+/* About content flexbox */
+.about-content {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.about-text {
+    flex: 1 1 300px;
+    font-size: 1.1rem;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+.about-text p + p {
+    margin-top: 1em;
+}
+
+.about-image {
+    flex: 1 1 300px;
+    text-align: center;
+}
+
+.about-image img {
+    max-width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    background-color: #2c3e50;
+    color: #bdc3c7;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 0.9rem;
+    margin-top: 60px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+}
+        </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="h1">Yadav's Interior Design</h1>
+            <nav>
+                <ul>
+                    <li><a href="/main" class="active">Home</a></li>
+                    <li><a href="/hall">Hall Designs</a></li>
+                    <li><a href="/bedroom">Bedroom Designs</a></li>
+                    <li><a href="/dining" >Dining Room Designs</a></li>
+                    <li><a href="/kitchen">Kitchen Designs</a></li>
+                     <li><a href="/bathroom" >Bathroom Designs</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2>Transform Your Space With Elegance</h2>
+                <p>Premium interior design solutions for your home</p>
+            </div>
+        </section>
+
+        <section class="featured-rooms">
+            <div class="container">
+                <h2>Featured Designs</h2>
+                <div class="room-grid">
+                    <div class="room-card">
+                        <img src="https://placeholder-image-service.onrender.com/image/300x200?prompt=Modern living room with comfortable sofas, coffee table, and elegant lighting&id=home-hall-1" alt="Modern living room design with comfortable seating and elegant lighting">
+                        <h3>Elegant Hall Design</h3>
+                        <a href="/hall" class="btn">View More</a>
+                        
+                    </div>
+                    
+                    <div class="room-card">
+                        <img src="https://placeholder-image-service.onrender.com/image/300x200?prompt=Luxurious bedroom with king size bed, nightstands, and soft lighting&id=home-bedroom-1" alt="Luxurious bedroom design with comfortable bed and elegant decor">
+                        <h3>Luxury Bedroom</h3>
+                        <a href="/bedroom" class="btn">View More</a>
+                    </div>
+
+
+                    
+                   <div class="room-card">
+                        <img src="https://img.freepik.com/premium-photo/interior-design-inspiration-modern-contemporary-style-dining-room-loveliness_31965-159529.jpg" alt="Modern dining room with artistic wall decor, wooden table, and chandelier">
+                        <h3>Modern dining </h3>
+                        <a href="/dining" class="btn">View More</a>
+                    </div>
+
+            
+                    <div class="room-card">
+                        <img src="https://placeholder-image-service.onrender.com/image/300x200?prompt=Modern kitchen with stainless steel appliances, island counter, and ample storage&id=home-kitchen-1" alt="Modern kitchen design with stainless steel appliances and island counter">
+                        <h3>Modern Kitchen</h3>
+                        <a href="/kitchen" class="btn">View More</a>
+                    </div>
+
+                   <div class="room-card">
+                     <img src="https://images.victorianplumbing.co.uk/images/79274c51-0658-441e-8ba7-37569f639ccb/d63fb162-487f-475f-9a72-2ec4904cd4ad/bathroom-hero-image.jpg?origin=bathroom-hero-image.png&h=460&w=940" alt="Luxurious modern bathroom with marble walls, double vanity, and soaking tub" />
+                     <h3>Luxury Bathroom</h3>
+                     <a href="/bathroom" class="btn">View More</a>
+                 </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="about-preview">
+            <div class="container">
+                <h2>About Our Designs</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>At Yadav's Interior Design, we create spaces that reflect your personality while ensuring functionality and comfort. Our team of experienced designers will help you transform your house into a home.</p>
+                        <p>We specialize in residential interior design with a focus on modern, contemporary, and traditional styles.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://placeholder-image-service.onrender.com/image/400x300?prompt=Cute decorative pig figurine on a stylish shelf in a modern interior&id=home-pig-1" alt="Decorative pig figurine in modern interior design">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Yadav's Interior Design. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

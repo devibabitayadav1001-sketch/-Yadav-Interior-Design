@@ -1,0 +1,236 @@
+<!-- bedroom.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bedroom Designs - Yadav's Interior Design</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .h1{
+    text-align: center;
+    font-weight: bold;
+    font-size: 40px;
+   
+}
+
+        /* Header */
+        header {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 20px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            color: #ecf0f1;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            padding: 6px 12px;
+            border-radius: 4px;
+            transition: background-color 0.3s ease;
+        }
+
+        nav ul li a:hover,
+        nav ul li a.active {
+            background-color: #e67e22;
+            color: #fff;
+        }
+
+        /* Page header */
+        .page-header {
+            background-color: #ecf0f1;
+            padding: 40px 0;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .page-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        .page-header p {
+            font-size: 1.2rem;
+            color: #7f8c8d;
+        }
+
+        /* Gallery grid */
+        .design-gallery .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .design-item {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .design-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+        }
+
+        .design-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .design-item h3 {
+            font-size: 1.3rem;
+            color: #e67e22;
+            margin: 15px 20px 8px;
+            flex-shrink: 0;
+        }
+
+        .design-item p {
+            font-size: 1rem;
+            color: #555;
+            margin: 0 20px 20px;
+            flex-grow: 1;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 15px 0;
+            text-align: center;
+            margin-top: 60px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            nav ul {
+                flex-direction: column;
+                gap: 15px;
+                align-items: center;
+            }
+
+            .page-header h2 {
+                font-size: 1.8rem;
+            }
+
+            .page-header p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="h1">Yadav's Interior Design</h1>
+            <nav>
+                <ul>
+                    <li><a href="/main">Home</a></li>
+                    <li><a href="/hall">Hall Designs</a></li>
+                    <li><a href="/bedroom" class="active">Bedroom Designs</a></li>
+                    <li><a href="/dining" >Dining Room Designs</a></li>
+                    <li><a href="/kitchen">Kitchen Designs</a></li>
+                    <li><a href="/bathroom" >Bathroom Designs</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h2>Bedroom Design Collection</h2>
+                <p>Discover relaxing bedroom designs for your perfect retreat</p>
+            </div>
+        </section>
+
+        <section class="design-gallery">
+            <div class="container">
+                <div class="gallery-grid">
+                    <div class="design-item">
+                        <img src="https://placeholder-image-service.onrender.com/image/400x300?prompt=Master bedroom with king size bed, plush headboard, and soft lighting&id=bedroom-design-1" alt="Master bedroom with king size bed and plush headboard" />
+                        <h3>Luxury Master Suite</h3>
+                        <p>Spacious bedroom with premium furnishings and elegant details</p>
+                    </div>
+
+                    <div class="design-item">
+                        <img src="https://placeholder-image-service.onrender.com/image/400x300?prompt=Modern minimalist bedroom with platform bed, clean lines, and neutral palette&id=bedroom-design-2" alt="Modern minimalist bedroom with platform bed and clean design" />
+                        <h3>Minimalist Retreat</h3>
+                        <p>Calm and clutter-free space for ultimate relaxation</p>
+                    </div>
+
+                    <div class="design-item">
+                        <img src="https://placeholder-image-service.onrender.com/image/400x300?prompt=Boys bedroom with themed decor, study area, and storage solutions&id=bedroom-design-3" alt="Boys bedroom with themed decor and study area" />
+                        <h3>Children's Paradise</h3>
+                        <p>Fun and functional spaces designed for young ones</p>
+                    </div>
+
+                    <div class="design-item">
+                        <img src="https://placeholder-image-service.onrender.com/image/400x300?prompt=Guest bedroom with comfortable bed, nightstands, and welcoming decor&id=bedroom-design-4" alt="Guest bedroom with comfortable bed and welcoming decor" />
+                        <h3>Guest Room Elegance</h3>
+                        <p>Comfortable and inviting space for your visitors</p>
+                    </div>
+
+                    <div class="design-item">
+                        <img src="https://placeholder-image-service.onrender.com/image/400x300?prompt=Small bedroom with space-saving furniture, built-in storage, and clever design&id=bedroom-design-5" alt="Small bedroom with space-saving furniture and built-in storage" />
+                        <h3>Compact Efficiency</h3>
+                        <p>Smart solutions for smaller spaces without compromising style</p>
+                    </div>
+
+                    <div class="design-item">
+                        <img src="https://placeholder-image-service.onrender.com/image/400x300?prompt=Bohemian style bedroom with textured fabrics, plants, and eclectic decor&id=bedroom-design-6" alt="Bohemian style bedroom with textured fabrics and plants" />
+                        <h3>Bohemian Dream</h3>
+                        <p>Eclectic and free-spirited design with personal touches</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Yadav's Interior Design. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

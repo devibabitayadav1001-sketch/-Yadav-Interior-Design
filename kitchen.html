@@ -1,0 +1,238 @@
+
+
+<!-- kitchen.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitchen Designs - Yadav's Interior Design</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.h1{
+    text-align: center;
+    font-weight: bold;
+    font-size: 40px;
+   
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+header {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 20px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #e67e22;
+    color: #fff;
+}
+
+/* Page header */
+.page-header {
+    background-color: #ecf0f1;
+    padding: 40px 0;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.page-header h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.page-header p {
+    font-size: 1.2rem;
+    color: #7f8c8d;
+}
+
+/* Gallery grid */
+.design-gallery .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.design-item {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.design-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+.design-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.design-item h3 {
+    font-size: 1.3rem;
+    color: #e67e22;
+    margin: 15px 20px 8px;
+    flex-shrink: 0;
+}
+
+.design-item p {
+    font-size: 1rem;
+    color: #555;
+    margin: 0 20px 20px;
+    flex-grow: 1;
+}
+
+/* Footer */
+footer {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 15px 0;
+    text-align: center;
+    margin-top: 60px;
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .page-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .page-header p {
+        font-size: 1rem;
+    }
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="h1">Yadav's Interior Design</h1>
+            <nav>
+                <ul>
+                    <li><a href="/main">Home</a></li>
+                    <li><a href="/hall">Hall Designs</a></li>
+                    <li><a href="/bedroom">Bedroom Designs</a></li>
+                    <li><a href="/dining" >Dining Room Designs</a></li>
+                    <li><a href="/kitchen" class="active">Kitchen Designs</a></li>
+                     <li><a href="/bathroom" >Bathroom Designs</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h2>Kitchen Design Collection</h2>
+                <p>Functional and beautiful kitchen designs for your home</p>
+            </div>
+        </section>
+
+        <section class="design-gallery">
+            <div class="container">
+                <div class="gallery-grid">
+                    <div class="design-item">
+                        <img src="https://placeholder-image-service.onrender.com/image/400x300?prompt=Modern kitchen with white cabinets, quartz countertops, and stainless steel appliances&id=kitchen-design-1" alt="Modern kitchen with white cabinets and quartz countertops">
+                        <h3>Contemporary White</h3>
+                        <p>Bright and clean kitchen with modern appliances and finishes</p>
+                    </div>
+                    
+                    <div class="design-item">
+                        <img src="https://placeholder-image-service.onrender.com/image/400x300?prompt=Farmhouse kitchen with apron sink, shaker cabinets, and rustic elements&id=kitchen-design-2" alt="Farmhouse kitchen with apron sink and shaker cabinets">
+                        <h3>Rustic Farmhouse</h3>
+                        <p>Charming country style with modern functionality</p>
+                    </div>
+                    
+                    <div class="design-item">
+                        <img src="https://placeholder-image-service.onrender.com/image/400x300?prompt=Industrial kitchen with concrete countertops, metal accents, and open shelving&id=kitchen-design-3" alt="Industrial kitchen with concrete countertops and metal accents">
+                        <h3>Urban Industrial</h3>
+                        <p>Edgy design with raw materials and utilitarian aesthetic</p>
+                    </div>
+                    
+                    <div class="design-item">
+                        <img src="https://placeholder-image-service.onrender.com/image/400x300?prompt=Traditional kitchen with wooden cabinets, ornate details, and classic fixtures&id=kitchen-design-4" alt="Traditional kitchen with wooden cabinets and ornate details">
+                        <h3>Classic Traditional</h3>
+                        <p>Timeless elegance with detailed craftsmanship</p>
+                    </div>
+                    
+                    <div class="design-item">
+                        <img src="https://placeholder-image-service.onrender.com/image/400x300?prompt=Small galley kitchen with efficient layout, smart storage, and light colors&id=kitchen-design-5" alt="Small galley kitchen with efficient layout and smart storage">
+                        <h3>Compact Galley</h3>
+                        <p>Space-efficient design maximizing every inch</p>
+                    </div>
+                    
+                    <div class="design-item">
+                        <img src="https://placeholder-image-service.onrender.com/image/400x300?prompt=Luxury kitchen with high-end appliances, custom cabinetry, and premium materials&id=kitchen-design-6" alt="Luxury kitchen with high-end appliances and custom cabinetry">
+                        <h3>Gourmet Luxury</h3>
+                        <p>Top-of-the-line kitchen for serious cooking and entertaining</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Yadav's Interior Design. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

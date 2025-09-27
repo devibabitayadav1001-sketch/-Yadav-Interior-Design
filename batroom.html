@@ -1,0 +1,241 @@
+<!-- bathroom.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bathroom Designs - Yadav's Interior Design</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .h1{
+            text-align: center;
+            font-weight: bold;
+            font-size: 40px;
+        }
+
+        /* Header */
+        header {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 20px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            color: #ecf0f1;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            padding: 6px 12px;
+            border-radius: 4px;
+            transition: background-color 0.3s ease;
+        }
+
+        nav ul li a:hover,
+        nav ul li a.active {
+            background-color: #e67e22;
+            color: #fff;
+        }
+
+        /* Page header */
+        .page-header {
+            background-color: #ecf0f1;
+            padding: 40px 0;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .page-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        .page-header p {
+            font-size: 1.2rem;
+            color: #7f8c8d;
+        }
+
+        /* Gallery grid */
+        .design-gallery .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .design-item {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .design-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+        }
+
+        .design-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .design-item h3 {
+            font-size: 1.3rem;
+            color: #e67e22;
+            margin: 15px 20px 8px;
+            flex-shrink: 0;
+        }
+
+        .design-item p {
+            font-size: 1rem;
+            color: #555;
+            margin: 0 20px 20px;
+            flex-grow: 1;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 15px 0;
+            text-align: center;
+            margin-top: 60px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            nav ul {
+                flex-direction: column;
+                gap: 15px;
+                align-items: center;
+            }
+
+            .page-header h2 {
+                font-size: 1.8rem;
+            }
+
+            .page-header p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="h1">Yadav's Interior Design</h1>
+            <nav>
+                <ul>
+                    <li><a href="/main">Home</a></li>
+                    <li><a href="/hall">Hall Designs</a></li>
+                    <li><a href="/bedroom">Bedroom Designs</a></li>
+                    <li><a href="/dining">Dining Room Designs</a></li>
+                    <li><a href="/kitchen">Kitchen Designs</a></li>
+                    <li><a href="/bathroom" class="active">Bathroom Designs</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h2>Bathroom Design Collection</h2>
+                <p>Discover luxurious bathroom designs for your daily sanctuary</p>
+            </div>
+        </section>
+
+        <section class="design-gallery">
+            <div class="container">
+                <div class="gallery-grid"> 
+       
+                <div class="design-item">
+                  <img src="https://images.livspace-cdn.com/w:3840/plain/https://d3gq2merok8n5r.cloudfront.net/abhinav/design-ideas-thumbnails-1628773921-7vSz1/jas-2025-1752131881-hKij1/bathroom-1752132842-JZJx7/a280-1754565391-2hBkz.jpg" alt="Vintage bathroom with clawfoot tub, subway tiles, and brass fixtures" />
+                  <h3>Vintage Elegance</h3>
+                  <p>A charming bathroom with clawfoot tub, classic subway tiles, and elegant brass accents that whisper old‑world luxury.</p>
+              </div>
+
+           <div class="design-item">
+              <img src="https://i.pinimg.com/564x/50/d6/7d/50d67d9a33e9c7573ebeee5f7090f2a1.jpg" alt="Minimalist bathroom with neutral tones, simple freestanding tub, and open shelving" />
+             <h3>Serene Minimalism</h3>
+            <p>An uncluttered sanctuary in soft neutrals with a freestanding tub and open shelving, offering calm and clarity.</p>
+          </div>
+
+
+          <div class="design-item">
+                <img src="https://interiosplash.com/wp-content/uploads/2024/10/bathroom-4.webp" alt="Luxurious master bathroom with marble surfaces, dual vanities, and oversized soaking tub" />
+                <h3>Masterpiece Luxury</h3>
+                <p>An upscale retreat with rich marble finishes, twin vanities, and a grand soaking tub made for indulgence.</p>
+        </div>
+
+
+        <div class="design-item">
+             <img src="https://www.wedezinestudio.com/blogs/wp-content/uploads/2025/05/wroom3.webp" alt="Modern bathroom with sleek white tiles, floating vanity, and rainfall shower" />
+             <h3>Modern Spa Haven</h3>
+             <p>Sleek whites, a floating vanity, and a rainfall shower converge in a refined modern bath design.</p>
+        </div>
+
+        <div class="design-item">
+          <img src="https://ansainteriors.com/wp-content/uploads/2022/03/luxury-interior-and-architecture.jpg" alt="Compact bathroom with space-saving design, wall-mounted sink, and mirrored storage" />
+         <h3>Smart Compact Design</h3>
+        <p>Cleverly designed to maximize space: wall-mounted sink, mirrored storage, and a streamlined layout.</p>
+       </div>
+
+
+        <div class="design-item">
+                <img src="https://smartscalehousedesign.com/wp-content/uploads/2023/03/8x7-modern-bathroom-smartscale-house-design.png" alt="Tropical bathroom with natural stone, greenery accents, and open shower" />
+                <h3>Tropical Wellness</h3>
+                <p>Nature-inspired design with stone textures, green foliage, and an open‑air feel to transform your bath into a retreat.</p>
+       </div>
+
+					
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Yadav's Interior Design. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
